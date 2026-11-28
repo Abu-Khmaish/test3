@@ -3,13 +3,101 @@
     margin: 0%;
     box-sizing: border-box;
 }
+.container{
+  
+      width: 90%;
+      margin: auto;
 
-.navbar{
-    background-color: teal;
-    color: black;
+}
+.header .container{
+   display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+.header {
+ padding: 21.84px;
+}
+ul{
+ list-style-type: none;
+}
+.list ul{
+   
+    display: flex;
+    flex-wrap: wrap;
+    gap: 60px;
+  
+}
+
+.list a{
+    
+    color: rgb(18, 19, 19);
+}
+.list a {
+    text-decoration: none;
+}
+.icons ul{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 21px;
+}
+
+.icons a{
+    color: cyan;
+}
+
+
+.items h2{
+    width: 100%;
+    text-align: center;
+    padding: 50px;
+}
+.items .container{
+   display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+.item{
     text-align: center;
 }
-.about{
-    text-align: center;
-    background-color: bisque;
+.items h3{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    padding-top: 10px;
+    padding-bottom: 10px;
+   
+}
+
+.show{
+   background-image: url(./images/flat-lay-composition-different-sized-plates\ 1.svg);
+   background-size: 100%;
+}
+.preview{
+background-color: #826F66;
+width: 420px;
+height: 480px;
+text-align: center;
+padding: 70px;
+}
+.preview img{
+    padding-bottom: 40px;
+}
+.a{
+    color: #FFFDFB;
+    font-size: 16px;
+    padding-bottom: 20px;
+}
+.b{
+   color: #FFFDFB;
+    font-size: 32px;
+    padding-bottom: 30px; 
+}
+
+.preview a{
+    display: inline-block;
+    width: 200px;
+    height: 10px;
+    border:20px white , solid;
+    text-decoration: none;
+    
 }
