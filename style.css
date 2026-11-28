@@ -9,12 +9,18 @@
       margin: auto;
 
 }
-.header .container{
-   display: flex;
-    justify-content: space-between;
-    align-items: center;
-    flex-wrap: wrap;
+h1,h2,h3,h4,h5{
+    font-family: Inter;
 }
+.row{
+    display:flex ;
+    flex-wrap: wrap;
+    align-items: center;
+}
+.header .row{
+    justify-content: space-between;
+}
+
 .header {
  padding: 21.84px;
 }
@@ -52,19 +58,25 @@ ul{
     text-align: center;
     padding: 50px;
 }
-.items .container{
-   display: flex;
-    justify-content: space-between;
-    align-items: center;
-    flex-wrap: wrap;
+.items .row{
+     gap: 30px;
+}
+.items .item{
+  
+   width: calc((100% - 90px) / 4 );
+
 }
 .item{
     text-align: center;
 }
+.item img{
+    width: 100%;
+}
 .items h3{
-    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-family: Inter; 
     padding-top: 10px;
     padding-bottom: 10px;
+    font-style: italic;
    
 }
 
